@@ -21,4 +21,5 @@ const scenery = {
     loopWidth: 1400,
     instances: [{ x: 600, width: 50, height: 150, speedX: 0 },{ x: 800, width: 50, height: 150, speedX: 0 },{ x: 1000, width: 50, height: 150, speedX: 0 }],
   },
+
 };
