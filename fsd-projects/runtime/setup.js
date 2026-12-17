@@ -3,7 +3,7 @@
 const THEME = {
   upperBackground: "midnightblue",
   ground: "slategrey",
-  lowerBackground: "darkgreen",
+  lowerBackground: "white",
 };
 
 // These control the ground position and height:
